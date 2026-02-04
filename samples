@@ -1,0 +1,12 @@
+#Heart Disease False Samples:
+#Age = 45
+#sex = Male(1)
+#Cholesterol = 200
+#Blood Sugar = 1 
+#ECG = 0 
+#Max heart rate = 150
+#Exercise induced angina =1 
+#ST Depression =1.0
+#slope of peak = 0
+#no.of major vessel = 0
+#thalassemia = 0
